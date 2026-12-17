@@ -1,0 +1,305 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e8ede5;
+  color: #343a32;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.todo-card {
+  width: 100%;
+  max-width: 720px;
+  padding: 55px 45px;
+  background-color: #fafaf6;
+  border: 1px solid #e0e6dc;
+  border-radius: 22px;
+  box-shadow: 0 8px 30px rgba(55, 75, 50, 0.06);
+}
+
+/* Header */
+.app-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.app-header h1 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: normal;
+  color: #343a32;
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: #858b80;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Statistik */
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.stat-box {
+  padding: 24px 12px;
+  background-color: #e9efe5;
+  border: 1px solid #dce5d7;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.stat-box p {
+  color: #788371;
+  font-size: 13px;
+}
+
+.stat-box h2 {
+  margin-top: 12px;
+  color: #596c50;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+/* Form */
+.todo-form {
+  display: flex;
+  width: 100%;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+.todo-form > input {
+  display: block;
+  flex: 1 1 0;
+  width: 0;
+  min-width: 0;
+  height: 56px;
+  padding: 0 18px;
+  border: 1px solid #dce2d8;
+  border-radius: 11px;
+  background-color: #ffffff;
+  color: #343a32;
+  font-size: 15px;
+  outline: none;
+}
+
+.todo-form > input:focus {
+  border-color: #879a7c;
+}
+
+.todo-form > input::placeholder {
+  color: #a0a69a;
+}
+
+.add-button {
+  flex: 0 0 130px;
+  height: 56px;
+  border: none;
+  border-radius: 11px;
+  background-color: #65775c;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.add-button:hover {
+  background-color: #506448;
+}
+
+/* Filter */
+.filter-buttons {
+  display: flex;
+  gap: 9px;
+  margin-bottom: 25px;
+}
+
+.filter-button {
+  padding: 10px 21px;
+  border: none;
+  border-radius: 25px;
+  background-color: #edf0e9;
+  color: #788371;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.filter-button:hover {
+  background-color: #dfe7d9;
+}
+
+.active-filter {
+  background-color: #65775c;
+  color: white;
+}
+
+/* Daftar tugas */
+.todo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 1px solid #e2e8dd;
+  border-radius: 11px;
+  background-color: white;
+}
+
+.task-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.task-content input {
+  width: 17px;
+  height: 17px;
+  accent-color: #65775c;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.task-content span {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #a3aa9d;
+}
+
+.delete-button {
+  padding: 6px;
+  border: none;
+  background: transparent;
+  color: #a17c73;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+/* Daftar kosong */
+.empty-state {
+  padding: 40px 10px;
+  text-align: center;
+}
+
+.empty-state p {
+  color: #99998f;
+  font-size: 14px;
+}
+
+/* Footer */
+.app-footer {
+  margin-top: 48px;
+  text-align: center;
+  color: #99998f;
+  font-size: 13px;
+}
+
+/* Tampilan HP */
+@media (max-width: 500px) {
+  .app-container {
+    padding: 20px 12px;
+  }
+
+  .todo-card {
+    padding: 35px 20px;
+  }
+
+  .app-header h1 {
+    font-size: 30px;
+  }
+
+  .stats-container {
+    gap: 7px;
+  }
+
+  .stat-box {
+    padding: 17px 5px;
+  }
+
+  .stat-box p {
+    font-size: 10px;
+  }
+
+  .stat-box h2 {
+    font-size: 23px;
+  }
+
+  .todo-form {
+    gap: 8px;
+  }
+
+  .todo-form > input {
+    flex: 1 1 0;
+    height: 50px;
+  }
+
+  .add-button {
+    flex-basis: 100px;
+    height: 50px;
+  }
+
+  .filter-buttons {
+    gap: 6px;
+  }
+
+  .filter-button {
+    flex: 1;
+    padding: 10px 5px;
+  }
+}
+
+/* Input dan pesan validasi */
+.input-group {
+  flex: 1;
+  min-width: 0;
+}
+
+.input-group input {
+  width: 100%;
+  height: 56px;
+  padding: 0 18px;
+  border: 1px solid #dce2d8;
+  border-radius: 11px;
+  background-color: #ffffff;
+  color: #343a32;
+  font-size: 15px;
+  outline: none;
+}
+
+.input-group input:focus {
+  border-color: #879a7c;
+}
+
+.error-message {
+  margin-top: 7px;
+  margin-left: 5px;
+  color: #c45b55;
+  font-size: 12px;
+}
